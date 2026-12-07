@@ -1,0 +1,18 @@
+const listening=[
+{title:"Booking a workshop",groups:[
+["Complete the booking notes. Write ONE WORD AND/OR A NUMBER in each gap.",null,[
+["Contact surname","Barton"],["Booking day this month (number only)","18"],["Material for the afternoon class","leather"],["Number of places required","3|three"],["Fee for each participant (£)","26|twenty-six|twenty six"],["Item each participant should bring","apron"],["Entrance facing the ___","canal"],["Meeting room colour","blue"],["Preferred payment method","card"],["Item to collect before leaving","pattern"]]]]},
+{title:"Riverside park orientation",groups:[
+["Choose the best answer.",null,[
+["What has changed at reception? | A It opens earlier. | B It has moved indoors. | C It only accepts cash.","B"],["Why is the western path closed? | A A bird is breeding nearby. | B A bridge is unsafe. | C A race is taking place.","A"],["Who may borrow the large binoculars? | A Only paying members | B Only children | C Anyone accompanied by a guide","C"],["When will the picnic shelters be reserved? | A During weekday afternoons | B On Sunday mornings | C Throughout Saturday","B"],["Why did the park stop handing out printed maps at the entrance? | A The routes change every day. | B The printer closed. | C Most copies were discarded quickly.","C"]]],
+["Complete the volunteer notes. Write ONE WORD ONLY.",null,[
+["Collect litter bags in the ___.","shed"],["Put broken glass in a separate ___.","bucket"],["Give the nearest ___ number when reporting an accident.","bench"],["At the end, record hours in the ___.","folder"],["During heavy rain, volunteers meet at the ___.","cafe|café"]]]]},
+{title:"Designing a research project",groups:[
+["What decision is made about each feature? Use A, B or C. A = retain as proposed, B = modify, C = omit.",["A","B","C"],[
+["A question about household income","C"],["The weekend observation slot","B"],["The two-minute introduction","A"],["The coloured response cards","B"],["The final open question","A"]]],
+["Choose the best answer.",null,[
+["What is the main weakness of approaching people in a queue? | A Noise makes recording impossible. | B People with little spare time may be missing. | C It produces too few interviews.","B"],["What did the pilot suggest about the word local? | A Interviewees defined it differently. | B It offended some interviewees. | C Everyone understood the same boundary.","A"],["How will the students deal with disagreement when coding? | A Discard the passage. | B Always use the tutor’s decision. | C Discuss the reason and record the rule.","C"],["Why repeat a count on a second day? | A To establish annual sales. | B To see how stable the observation is. | C To count the same people twice.","B"],["What will the tutor receive first? | A A revised question sheet | B The final charts | C A list of participants’ names","A"]]]]},
+{title:"Tracing the history of a town clock",groups:[
+["Complete the lecture notes. Write ONE WORD ONLY in each gap.",null,[
+["The initial request concerned the clock’s ___.","colour|color"],["The earliest payment record mentioned a ___.","cart"],["One picture shows a ___ in front of the dial.","branch"],["A builder’s account records work on the ___.","roof"],["Workers used a ___ to raise heavy parts.","pulley"],["Later repairs were identifiable from the shape of each ___.","screw"],["The original schedule was adjusted to suit the ___.","market"],["The bell could be heard less clearly after a new ___ opened.","factory"],["The most detailed complaint came from a ___.","baker"],["Students were asked to record their level of ___ beside each claim.","confidence"]]]]}
+];
